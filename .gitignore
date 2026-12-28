@@ -1,0 +1,13 @@
+# the game and everything taken from it
+*.iso
+*.rar
+/orig/
+/game/
+/decomp/
+# build output, tests, temporary files
+/dist/
+/scratch/
+/wrapper/build/
+__pycache__/
+*.obj
+*.res
